@@ -4,10 +4,10 @@ LiftSignPlus is an attempt at creating a new version of the [older LiftSign plug
 
 # Features
 
-* Fully customizable signs and messages
-* Customizable max teleport range or max height / max depth.
-* Optional teleport cooldown
-* Customizable block blacklist
+* Customizable sign text and chat messages
+* Customizable "max teleport range" or height/depth limitations
+* Customizable list of dangerous blocks
+* Customizable teleport cooldown (with bypass permission)
 * Lift Modifiers (Extra optional features that can be added to signs to enhance teleportation)
   * Link Modifier: Force two signs to link up regardless of other signs in between.
   * Anchor Modifier: Change teleport behavior to force being teleported on top of signs.
