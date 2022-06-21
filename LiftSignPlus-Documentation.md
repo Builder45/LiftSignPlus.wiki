@@ -7,3 +7,9 @@ LiftSignPlus is an attempt at creating a new version of the [older LiftSign plug
 * Optional teleport cooldown
 * Customizable block blacklist
 * Lift Modifiers (Extra optional features that can enhance the teleportation experience)
+
+# Resources
+* Basic Guide
+* Advanced Guide
+* Commands and Permissions
+* Configuration setup
