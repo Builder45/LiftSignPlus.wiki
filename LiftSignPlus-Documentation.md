@@ -1,2 +1,1 @@
-Welcome to the LiftSignPlus wiki!
-Test
+LiftSignPlus is an attempt at reviving the [old LiftSign plugin](https://dev.bukkit.org/projects/liftsign) and updating it with extra optional features.
