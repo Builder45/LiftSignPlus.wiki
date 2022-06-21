@@ -1,4 +1,5 @@
-1. [Basic Guide](https://github.com/Builder45/LiftSignPlus/wiki/)
-2. [Advanced Guide](https://github.com/Builder45/LiftSignPlus/wiki/)
+0. [Docs](https://github.com/Builder45/LiftSignPlus/wiki/)
+1. [Basic Guide](https://github.com/Builder45/LiftSignPlus/wiki/Basic_Guide)
+2. [Advanced Guide](https://github.com/Builder45/LiftSignPlus/wiki/Advanced_Guide)
 3. [Commands & Permissions](https://github.com/Builder45/LiftSignPlus/wiki/)
 4. [Configuration Setup](https://github.com/Builder45/LiftSignPlus/wiki/)
